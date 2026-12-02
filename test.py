@@ -8,9 +8,12 @@ client=genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 MAX_CONVERSATION_TOKENS=1000  # ADDED
 chat=client.chats.create(model='gemini-3.8-flash',config=types.GenerateContentConfig(system_instruction='You are a friendly co-worker,Keep answers short.'))
 while True:
+    print('chat with AI(type break to stop the conversation)')
     print('-'*20)
     prompt=input('enter prompt:')
     print('-'*20)
+    if prompt=='break':
+        break
     response=chat.send_message(prompt)
     token_input=response.usage_metadata.prompt_token_count
     token_output=response.usage_metadata.candidates_token_count
