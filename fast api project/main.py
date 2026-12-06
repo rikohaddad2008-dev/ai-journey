@@ -1,7 +1,7 @@
 # pip install "fastapi[standard]"
 #pip install uvicorn
 #uvicorn main:app --reload
-#http://127.0.0.1:8000/count
+#http://127.0.0.1:8000/
 #http://127.0.0.1:8000/docs 
 
 from fastapi import FastAPI
@@ -19,9 +19,6 @@ def count_words(data: TextInput):
 
 
 
-student={
-    1:{'name':'john','age':17,'class':12},
-}
 
 
 @app.get("/")

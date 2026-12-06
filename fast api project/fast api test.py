@@ -1,7 +1,7 @@
 # pip install "fastapi[standard]"
 #pip install uvicorn
-#uvicorn bss:app --reload
-#http://127.0.0.1:8000/ai
+#uvicorn fast api test:app --reload
+#http://127.0.0.1:8000/
 #http://127.0.0.1:8000/docs 
 
 from google import genai
