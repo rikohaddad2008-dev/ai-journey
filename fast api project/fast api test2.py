@@ -7,9 +7,6 @@ from google import genai
 from dotenv import load_dotenv
 import os
 from fastapi import FastAPI
-from fastapi import Path
-from fastapi import HTTPException #added
-import types
 from pydantic import BaseModel
 app=FastAPI()
 load_dotenv()

@@ -1,7 +1,7 @@
 # pip install "fastapi[standard]"
 #pip install uvicorn
 #uvicorn main:app --reload
-# go to http://127.0.0.1:8000/count to see
+#http://127.0.0.1:8000/count
 #http://127.0.0.1:8000/docs 
 
 from fastapi import FastAPI
